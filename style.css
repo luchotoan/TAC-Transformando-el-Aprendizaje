@@ -1,0 +1,262 @@
+﻿/* Paleta de Colores UNIPAMPLONA:
+    Rojo Principal: #AD3333
+    Azul Marino: #003366
+    Gris Claro: #DADADA
+*/
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F5F5F5; /* Fondo claro */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Encabezado y Navegación --- */
+header {
+    background-color: #003366; /* Azul Marino */
+    color: #FFF;
+    padding: 15px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+    margin-right: 15px;
+}
+
+.blog-title {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+nav {
+    background-color: #AD3333; /* Rojo Principal */
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 10px;
+}
+
+nav a {
+    color: #FFF;
+    text-decoration: none;
+    padding: 8px 15px;
+    margin: 0 5px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #C04343;
+}
+
+/* --- Estructura Principal --- */
+.container {
+    display: flex;
+    max-width: 1100px;
+    margin: 20px auto;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.sidebar {
+    width: 250px;
+}
+
+.content {
+    flex-grow: 1;
+    background-color: #FFF;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Títulos --- */
+.section-title {
+    color: #003366;
+    border-bottom: 3px solid #AD3333;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.subsection-title {
+    color: #333;
+    font-size: 1.3rem;
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+/* ---------------------------------------------------- */
+/* --- AJUSTES DE TARJETAS DE MIEMBROS (INICIO) --- */
+/* ---------------------------------------------------- */
+
+.members-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: nowrap;
+    align-items: stretch; /* Asegura que todas las tarjetas tengan la misma altura */
+}
+
+.member-card {
+    width: 18%; /* 5 tarjetas por fila */
+    background-color: #FAFAFA;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    
+    /* Mantiene las tarjetas grandes y uniformes */
+    min-height: 500px; 
+    display: flex;
+    flex-direction: column;
+    /* CORRECCIÓN: Se elimina justify-content: space-between para que el contenido se apile en la parte superior */
+}
+
+.member-card h4 {
+    color: #003366;
+    /* CORRECCIÓN: Se añaden estas propiedades para alinear nombres de una y dos líneas */
+    margin: 5px 0 15px 0; 
+    min-height: 48px; /* Espacio para 2 líneas de texto */
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+}
+
+.member-image {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover;
+    border-radius: 4px;
+    border: 3px solid #AD3333;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.lema-personal {
+    font-style: italic;
+    color: #AD3333;
+    margin-top: 10px; /* Se queda en 10px para seguir al texto de presentación */
+    font-weight: bold;
+}
+
+/* ---------------------------------------------------- */
+/* --- AJUSTES DE TARJETAS DE MIEMBROS (FIN) --- */
+/* ---------------------------------------------------- */
+
+
+/* --- Contenido de Entradas --- */
+
+.entry-block {
+    margin-bottom: 30px;
+}
+
+/* --- AJUSTE SOLICITADO: Borde y tamaño para imágenes de Entradas y Proyecto --- */
+.blog-image {
+    max-width: 100%;
+    height: auto; /* Permite que la altura se ajuste proporcionalmente */
+    display: block;
+    margin: 15px auto; 
+    /* Estilo igual a las fotos de perfil */
+    border-radius: 6px;
+    border: 3px solid #AD3333; /* Borde rojo solicitado */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Fila de imágenes TAC en Entrada 1 --- */
+.tac-images-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.tac-images-row img {
+    width: 19%; /* 5 imágenes por fila */
+    border-radius: 6px;
+    /* Aseguramos que también tengan el borde si usan esta clase */
+    border: 3px solid #AD3333;
+}
+
+/* --- Video --- */
+
+.video-placeholder {
+    background-color: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.video-blog {
+    width: 100%;
+    height: auto;
+    /* Borde igual a las fotos */
+    border: 3px solid #AD3333;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* --- Pie de página --- */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #003366;
+    color: #DADADA;
+    margin-top: 20px; /* Asegura un margen entre el contenido y el footer */
+    width: 100%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* --- Responsive --- */
+
+@media (max-width: 768px) {
+
+    .members-grid {
+        flex-wrap: wrap;
+    }
+
+    .member-card {
+        width: 100%;
+        min-height: auto; 
+        height: auto; 
+    }
+
+    .member-card h4 {
+        min-height: auto; 
+    }
+
+    .tac-images-row {
+        flex-wrap: wrap;
+    }
+
+    .tac-images-row img {
+        width: 100%;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+}
