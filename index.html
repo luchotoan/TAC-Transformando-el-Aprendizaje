@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TAC: Transforrmando el Aprendizaje</title>
+    <title>TAC: Conectando Aprendizaje y Conocimiento</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="escudounipamplona.png">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
@@ -32,8 +32,7 @@
         </aside>
 
         <main class="content">
-<section id="inicio" class="blog-section">
-    <h2 class="section-title">Bienvenid@ a nuestro Blog TAC: Transformando el Aprendizaje</h2>
+<section id="inicio" class="blog-section" style="display:block;"> <h2 class="section-title">Bienvenid@ a nuestro Blog TAC: Transformando el Aprendizaje</h2>
     <p>Este espacio es el resultado de un recorrido por las <b>Tecnologías para el Aprendizaje y el Conocimiento (TAC)</b>, donde exploramos cómo las herramientas digitales pueden ir más allá del simple uso, convirtiéndose en motores de un aprendizaje <b>autónomo, colaborativo y significativo</b>.</p>
     
     <h3 class="subsection-title"> Nuestros Integrantes de Grupo</h3>
@@ -44,7 +43,7 @@
             <h4>Luis Alejandro <br> Torres Angarita</h4>
             <p>
                 <b>Presentación: </b>
-                ¡Hola! Soy Luis, tengo 19 años y me gusta mucho escuchar música, aprender idiomas y pasar tiempo con mi familia. Actualmente estudio segundo semestre de Ingeniería de Sistemas en la Universidad de Pamplona.
+                ¡Hola! Soy Luis, 19 años y me gusta mucho escuchar música, aprender idiomas y pasar tiempo con mi familia. Actualmente estudio segundo semestre de Ingeniería de Sistemas en la Universidad de Pamplona.
             </p>
             <p class="lema-personal">"Las cosas simples son las más extraordinarias".</p>
         </div>
@@ -63,7 +62,7 @@
             <h4>Danna Yaslin <br> Sanabria Serrano</h4>
             <p>
                 <b>Presentación: </b>
-                ¡Hola! Soy Danna, tengo 18 años, me gusta hacer ejercicio y ver películas, me considero una persona responsable y me gusta aprender cada día cosas nuevas, como también escuchar música y convivir con mi familia.
+                ¡Hola! Soy Danna, 18 años, me gusta hacer ejercicio y ver películas, me considero una persona responsable y me gusta aprender cada día cosas nuevas, como también escuchar música y convivir con mi familia.
             </p>
             <p class="lema-personal">"Cada pequeño paso que das hoy te acerca al lugar donde sueñas estar mañana".</p>
         </div>
@@ -388,8 +387,7 @@
 
             </section>
             
-            <section id="experiencia" class="blog-section" style="display:block;">
-                <h2 class="section-title">Entrada 3: Mi experiencia aprendiendo con TAC</h2>
+            <section id="experiencia" class="blog-section" style="display:none;"> <h2 class="section-title">Entrada 3: Mi experiencia aprendiendo con TAC</h2>
                 
                 <div class="entry-block">
                     <h3 class="subsection-title">Luis Alejandro Torres Angarita</h3>
@@ -597,11 +595,11 @@
             // Manejo de la carga inicial de la página
             const initialHash = window.location.hash;
             
-            // Carga por defecto la sección 'Inicio' (#inicio) en lugar de '#experiencia'
+            // Carga por defecto la sección 'Inicio' (#inicio)
             if (initialHash && document.querySelector(initialHash)) {
                 showSection(initialHash);
             } else {
-                showSection('#inicio'); // CORREGIDO: Ahora muestra Inicio por defecto
+                showSection('#inicio'); // CORRECCIÓN 3: Muestra Inicio por defecto
                 if(initialHash) {
                     history.replaceState(null, null, ' ');
                 }
